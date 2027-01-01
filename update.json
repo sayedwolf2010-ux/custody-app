@@ -1,6 +1,6 @@
 {
- "versionCode": 5,
- "versionName": "1.4",
- "apkUrl": "https://github.com/sayedwolf2010-ux/custody-app/releases/download/v1.4/custody-app.apk",
- "notes": "إضافة قسم سلف شخصية وزرار التحقق من التحديثات"
+ "versionCode": 6,
+ "versionName": "1.5",
+ "apkUrl": "https://github.com/sayedwolf2010-ux/custody-app/releases/download/v1.5/custody-app.apk",
+ "notes": "إصلاح حذف الحركة والحساب والسلفة والتسديد (حوارات التأكيد كانت لا تظهر)، وإصلاح تنبيهات التطبيق والرقم السري واستعادة النسخة الاحتياطية ومسح البيانات وتأكيد تنزيل التحديث، مع تحسينات في التقارير وحفظ البيانات"
 }
